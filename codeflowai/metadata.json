@@ -1,0 +1,5 @@
+{
+  "name": "CodeFlowAI",
+  "description": "An AI-powered tool that generates flowcharts and step-by-step algorithms from your code, helping you visualize logic and understand complex processes instantly.",
+  "requestFramePermissions": []
+}

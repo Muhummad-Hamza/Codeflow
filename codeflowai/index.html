@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeFlowAI - Generate Flowcharts from Code</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary': '#6366F1',
+              'secondary': '#10B981',
+              'dark-bg': '#111827',
+              'dark-card': '#1F2937',
+              'dark-text': '#F9FAFB',
+              'dark-subtle': '#9CA3AF',
+            }
+          }
+        }
+      }
+    </script>
+    <script type="module">
+      import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+      mermaid.initialize({ 
+        startOnLoad: false, 
+        theme: 'dark',
+        themeVariables: {
+          background: '#1F2937',
+          primaryColor: '#374151',
+          primaryTextColor: '#F9FAFB',
+          primaryBorderColor: '#6366F1',
+          lineColor: '#9CA3AF',
+          textColor: '#F9FAFB',
+          fontSize: '16px',
+        }
+      });
+      window.mermaid = mermaid;
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.4",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.25.0",
+    "@heroicons/react/": "https://aistudiocdn.com/@heroicons/react@^2.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-dark-bg text-dark-text">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
